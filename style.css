@@ -1,0 +1,104 @@
+*{
+    backdrop-filter: blur(20px);
+}
+
+
+body{
+    
+    color: white;
+    background: radial-gradient(circle at bottom right, #5F30F8,#FC8867,transparent 50%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #1A1A1A;
+    background-position: bottom right;
+    background-size: 40%;
+    font-family: "Poppins", sans-serif;
+    
+}
+
+.judul{
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    justify-self: center;
+    margin-right: 300px;
+  
+    
+    
+}
+
+.gradient{
+    background: linear-gradient(to right, #5F30F8,#FC8867);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.kontainer-1{
+    
+    display: flex;
+    justify-self: center;
+    border-radius: 10px;
+    width: 70%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+
+.kontainer-2{
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.slide{
+    display: flex;
+    animation: slide 20s linear infinite;
+
+}
+
+.kotak{
+    background-color: rgba(33,33,33, 0.6);
+    width: 225px;
+    height: 375px;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+   
+}
+
+button{
+
+    margin-top: 70px;
+    margin-left: 5px;
+    background-color: #2D272A ;
+    border: none;
+    border-radius: 5%;
+    width: 60px;
+    height: 45px;
+}
+button:hover{
+    background-color: rgba(43,39,41, 0.7) ;
+    cursor: pointer;
+}
+
+.profile{
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.profile img{
+    border-radius: 50%;
+    
+}
+
+.kotak p{
+    font-size: 10px;
+    
+}
+.material-symbols-outlined{
+    color: yellow;
+    background-color: transparent;
+}
+
